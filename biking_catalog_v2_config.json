@@ -1,0 +1,13 @@
+{
+  "db_path": "/Volumes/HesiSSD/07_Database/biking_catalog_v2.db",
+  "sync_dirs": [
+    {
+      "root": "/Volumes/HesiSSD/01_Raw_Footage/Insta360X4-raw",
+      "camera": "Insta360X4"
+    },
+    {
+      "root": "/Volumes/HesiSSD/01_Raw_Footage/GoPro12-raw",
+      "camera": "GoProHERO12Black"
+    }
+  ]
+}
